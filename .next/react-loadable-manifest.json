@@ -1,0 +1,82 @@
+{
+  "../node_modules/@react-three/drei/core/VideoTexture.js -> hls.js": {
+    "id": "../node_modules/@react-three/drei/core/VideoTexture.js -> hls.js",
+    "files": []
+  },
+  "../node_modules/@react-three/drei/web/FaceLandmarker.js -> @mediapipe/tasks-vision": {
+    "id": "../node_modules/@react-three/drei/web/FaceLandmarker.js -> @mediapipe/tasks-vision",
+    "files": []
+  },
+  "app/dashboard/admin/page.jsx -> @/services/crudService": {
+    "id": "app/dashboard/admin/page.jsx -> @/services/crudService",
+    "files": [
+      "static/chunks/_app-pages-browser_src_services_crudService_js.js"
+    ]
+  },
+  "app/dashboard/page.jsx -> @/components/dashboard/LiveAttackFeed": {
+    "id": "app/dashboard/page.jsx -> @/components/dashboard/LiveAttackFeed",
+    "files": [
+      "static/chunks/_app-pages-browser_src_components_dashboard_LiveAttackFeed_jsx.js"
+    ]
+  },
+  "app/dashboard/page.jsx -> @/components/dashboard/SystemHealthPanel": {
+    "id": "app/dashboard/page.jsx -> @/components/dashboard/SystemHealthPanel",
+    "files": [
+      "static/chunks/_app-pages-browser_src_components_dashboard_SystemHealthPanel_jsx.js"
+    ]
+  },
+  "app/dashboard/page.jsx -> @/components/dashboard/TerminalConsole": {
+    "id": "app/dashboard/page.jsx -> @/components/dashboard/TerminalConsole",
+    "files": [
+      "static/chunks/_app-pages-browser_src_components_dashboard_TerminalConsole_jsx.js"
+    ]
+  },
+  "app/threats/page.jsx -> @/components/dashboard/TerminalConsole": {
+    "id": "app/threats/page.jsx -> @/components/dashboard/TerminalConsole",
+    "files": [
+      "static/chunks/_app-pages-browser_src_components_dashboard_TerminalConsole_jsx.js"
+    ]
+  },
+  "app/threats/page.jsx -> @/components/threats/IPChecker": {
+    "id": "app/threats/page.jsx -> @/components/threats/IPChecker",
+    "files": [
+      "static/chunks/_app-pages-browser_src_components_threats_IPChecker_jsx.js"
+    ]
+  },
+  "app/threats/page.jsx -> @/components/threats/MalwareScanner": {
+    "id": "app/threats/page.jsx -> @/components/threats/MalwareScanner",
+    "files": [
+      "static/chunks/_app-pages-browser_src_components_threats_MalwareScanner_jsx.js"
+    ]
+  },
+  "app/threats/page.jsx -> @/components/threats/PhishingChecker": {
+    "id": "app/threats/page.jsx -> @/components/threats/PhishingChecker",
+    "files": [
+      "static/chunks/_app-pages-browser_src_components_threats_PhishingChecker_jsx.js"
+    ]
+  },
+  "context/AuthContext.jsx -> @/firebase/config": {
+    "id": "context/AuthContext.jsx -> @/firebase/config",
+    "files": [
+      "static/chunks/_app-pages-browser_src_firebase_config_js.js"
+    ]
+  },
+  "context/AuthContext.jsx -> firebase/auth": {
+    "id": "context/AuthContext.jsx -> firebase/auth",
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_firebase_auth_dist_esm_index_esm_js.js"
+    ]
+  },
+  "context/AuthContext.jsx -> firebase/firestore": {
+    "id": "context/AuthContext.jsx -> firebase/firestore",
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_firebase_firestore_dist_esm_index_esm_js.js"
+    ]
+  },
+  "sections/landing/HeroSection.jsx -> @/components/animations/CyberGlobe": {
+    "id": "sections/landing/HeroSection.jsx -> @/components/animations/CyberGlobe",
+    "files": [
+      "static/chunks/_app-pages-browser_src_components_animations_CyberGlobe_jsx.js"
+    ]
+  }
+}

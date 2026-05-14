@@ -1,0 +1,9 @@
+{
+  "/page": "app/page.js",
+  "/ml-simulation/page": "app/ml-simulation/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/threats/page": "app/threats/page.js",
+  "/blog/page": "app/blog/page.js",
+  "/dashboard/admin/page": "app/dashboard/admin/page.js",
+  "/dashboard/page": "app/dashboard/page.js"
+}
